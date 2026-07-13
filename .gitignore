@@ -1,0 +1,9 @@
+.env
+target/
+*.class
+.idea/
+.vscode/
+bin/
+*.log
+desktop.ini
+
